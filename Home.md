@@ -28,3 +28,6 @@ floorplanning is run using run_floorplan
 Chip area can be found in the header of the runs/%DATE%/results/floorplan/*.def file.
 The floorplan can be viewed using magic. the command is magic -T %PATH_TO_TECH_FILE_IN_PDKS% ref read %PATH_TO_MERGED.LEF_IN_RUNS_DATE_FOLDER% def read %PATH_TO_DEF_FILE_IN_FLOORPLAN_FOLDER% &
 In the case of the example ":~/Desktop/work/tools/openlane_working_dir/openlane/designs/picorv32a/runs/29-06_20-37/results/floorplan$ magic -T /home/toomas/Desktop/work/tools/openlane_working_dir/pdks/sky130A/libs.tech/magic/sky130.tech ref read ../../tmp/merged.lef def read picorv32a.floorplan.def &" (The & keeps the terminal free after magic starts)
+
+<p>
+Magic, select whole core with s, then center with v.
