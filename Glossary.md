@@ -1,6 +1,6 @@
 |Acronym|Description|
 |---|---|
-|PDK||
+|PDK|Process Design Kit|
 |VLSI||
 |LEF||
 |RTL||
