@@ -1,6 +1,8 @@
 This repo was made while taking the Advanced Physical Design course through [VLSI System Design](https://www.vlsisystemdesign.com/).<p>
 This uses the [OpenLANE project](https://github.com/The-OpenROAD-Project/OpenLane).
 
+## Day 1
+
 Each logic element is comprised of one of several standard cells. Each cell is a fixed height and variable width. While the width of the cells is variable, the width is an integer multiple of a standard unit.
 
 The flow.tcl file contains the entire script for creating the GDSII file. The script can be run in interactive mode to step through the process.
@@ -20,6 +22,8 @@ Decoupling capacitors are used to ensure when logic elements switch, the change 
 <p>
 Power planning is an examination of the netlist to estimate the maximum IDD and ISS currents that could be experienced during switching. If IDD becomes too great the voltage VDD can sag, causing signals to exit the noise margin and enter the undefined region. Similarly if ISS is too great a voltage may appear on VSS (known as ground bounce) which can also cause undefined behavior. This can be mitigated by constructing a grid of power and ground wires from multiple power supplies. This way each cell will draw from the closest power supply which will lower the local current draw. 
 <p>
+
+floorplanning is run using run_floorplan
 
 Chip area can be found in the header of the runs/%DATE%/results/floorplan/*.def file.
 The floorplan can be viewed using magic. the command is magic -T %PATH_TO_TECH_FILE_IN_PDKS% ref read %PATH_TO_MERGED.LEF_IN_RUNS_DATE_FOLDER% def read %PATH_TO_DEF_FILE_IN_FLOORPLAN_FOLDER% &
