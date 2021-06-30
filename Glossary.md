@@ -3,3 +3,5 @@
 |PDK||
 |VLSI||
 |LEF||
+|RTL||
+|GDSII||
