@@ -1,1 +1,2 @@
-Welcome to the openlane-workshop wiki!
+This repo was made while taking the Advanced Physical Design course through [VLSI System Design](https://www.vlsisystemdesign.com/).<p>
+This uses the [OpenLANE project](https://github.com/The-OpenROAD-Project/OpenLane).
