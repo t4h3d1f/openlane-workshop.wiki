@@ -11,3 +11,10 @@ Aspect ratio is the height/width of the physical core.<p>
 Floor planning is the process of placing discrete IP blocks. Each IP block is a standardized black box of logic circuitry. The user provided netlist is converted into common IP block prior to floor planning.<p>
 Some cells/IP blocks are placed by the user, these cells are referred to as preplaced cells. They are called this because their placement is done before an automatic place and route tool is run. The place and route tool determines the optimal location for all remaining cells and makes the wire connections between them.
 <p>
+Decoupling capacitors are used to ensure when logic elements switch, the change in charge is sufficient that the signal is withing the noise margin. The decoupling capacitors are placed physically close to the cell to minimize the effects of resistive and inductive losses in the wire from VDD and VSS.
+<p>
+Power planning is an examination of the netlist to estimate the maximum IDD and ISS currents that could be experienced during switching. If IDD becomes too great the voltage VDD can sag, causing signals to exit the noise margin and enter the undefined region. Similarly if ISS is too great a voltage may appear on VSS (known as ground bounce) which can also cause undefined behavior. This can be mitigated by constructing a grid of power and ground wires from multiple power supplies. This way each cell will draw from the closest power supply which will lower the local current draw. 
+<p>
+
+Chip area can be found in the header of the runs/%DATE%/results/floorplan/*.def file.
+The floorplan can be viewed using magic. the command is magic -T %PATH_TO_TECH_FILE_IN_PDKS% ref read %PATH_TO_MERGED.LEF_IN_RUNS_DATE_FOLDER% def read %PATH_TO_DEF_FILE_IN_FLOORPLAN_FOLDER% &
