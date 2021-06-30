@@ -3,6 +3,11 @@ This uses the [OpenLANE project](https://github.com/The-OpenROAD-Project/OpenLan
 
 Each logic element is comprised of one of several standard cells. Each cell is a fixed height and variable width. While the width of the cells is variable, the width is an integer multiple of a standard unit.
 
+The flow.tcl file contains the entire script for creating the GDSII file. The script can be run in interactive mode to step through the process.
+
+The first step after starting openlane and loading requirements is to create the filesystem with the prep command.
+
+Synthesis is run with the "run_synthesis" command.
 ## Day 2 - Chip floor planning and library cells
 
 Core utilization is the percentage of the available silicon used for the netlist. The utilization factor is found using the equation (area of netlist)/(total area of core). In practice utilization will be around 50 - 60%.
