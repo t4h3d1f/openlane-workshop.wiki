@@ -31,3 +31,8 @@ In the case of the example ":~/Desktop/work/tools/openlane_working_dir/openlane/
 
 <p>
 Magic, select whole core with s, then center with v.
+
+### Libraries
+Libraries contain information of the size of each standard cell. Standard cells have different sizes with different operational speeds (lower delays).
+<p>
+After cells are placed, buffers are inserted as needed in the signal paths. Addition of buffers is determined by wire length and capacitance. 
